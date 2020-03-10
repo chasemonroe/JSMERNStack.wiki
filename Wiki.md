@@ -9,6 +9,7 @@ https://www.udemy.com/course/mern-stack-front-to-back/
 # Technologies Leveraged:
 ## Client (Front-End)
 ### ReactJS
+I leveraged ReactJS for the front end of the application. 
 
 ### Redux 
 Implemented Redux for State Management and Debugging. 
