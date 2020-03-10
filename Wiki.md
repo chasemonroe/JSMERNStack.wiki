@@ -1,6 +1,8 @@
 # JSMERNStack Wiki
 ### Author: Chase Parr
 
+
+
 This is more or less a template project that demonstrates my capability to build a full stack web application with ReactJS. It is based on Brad Traversy's tutorial Udemy class. It is an application that allows Developers to connect with each other, set up a profile, and post about relevant Software Development Topics. It takes advantage of the GitHub API to get Developer's public repos and displays them on the application. 
 
 If you are interested in building this application, I will list his tutorial here:
