@@ -19,7 +19,7 @@ I used express as a way to implement my API's with the Express Router.
 ### Express Validator - Validation for Express
 I used Express Validator as a way to validate my fields on the server side before they are sent to the database. 
 
-## MongoDB Database
+### MongoDB Database
 I used MongoDB as my database. 
 
 ### mongoose - ORM
@@ -36,7 +36,6 @@ I used config as a secure way to manage my secrets such as my connection string 
 
 ### gravatar 
 I used gravatar to get a user's gravatar information to display information about them in the application. 
-
 
 ## Heroku 
 I deployed the application with Heroku 
